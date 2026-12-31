@@ -103,6 +103,31 @@ h1 {
 /* Plain text */
 .text p { max-width: 840px; margin: 0 0 14px; }
 
+/* Home: text beside the photo, photo on top on phones */
+.home { display: grid; grid-template-columns: 1fr 324px; gap: 55px; align-items: start; margin-top: 56px; }
+.home img { grid-column: 2; grid-row: 1; display: block; width: 100%; height: auto; }
+.home .text { grid-column: 1; grid-row: 1; }
+.home .text p { margin-bottom: 18px; font-size: 20px; line-height: 1.55; text-align: justify; text-wrap: pretty; }
+.home .text p:first-child { margin-top: -6px; }
+.home svg { display: block; width: 26px; height: 26px; fill: currentColor; }
+
+.contact { display: flex; align-items: center; gap: 12px; width: max-content; margin-bottom: 14px; font-size: 19px; }
+.home p + .contact { margin-top: 26px; }
+.icons { display: flex; gap: 22px; margin-top: 20px; }
+.icons a:hover { color: var(--muted); }
+
+@media (max-width: 860px) {
+  .home { grid-template-columns: 1fr 240px; gap: 32px; }
+  .home .text p { text-align: left; }
+}
+
+@media (max-width: 640px) {
+  .home { grid-template-columns: 1fr; gap: 24px; margin-top: 28px; }
+  .home img { grid-column: 1; aspect-ratio: 10 / 9; max-height: 420px; object-fit: cover; object-position: 50% 15%; }
+  .home .text { grid-row: 2; }
+  .home .text p { font-size: 19px; }
+}
+
 @media (max-width: 480px) {
   body { padding: 28px 20px 60px; }
   .site-nav { column-gap: 15px; }
