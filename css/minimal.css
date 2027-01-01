@@ -106,7 +106,7 @@ h1 {
 .text p { max-width: 840px; margin: 0 0 14px; }
 
 /* Home: text beside the photo, photo on top on phones */
-.home { display: grid; grid-template-columns: 1fr 324px; gap: 55px; align-items: start; margin-top: 56px; }
+.home { display: grid; grid-template-columns: 1fr 336px; gap: 43px; align-items: start; margin-top: 56px; }
 .home img { grid-column: 2; grid-row: 1; display: block; width: 100%; height: auto; }
 .home .text { grid-column: 1; grid-row: 1; }
 .home .text p { margin-bottom: 18px; font-size: 20px; line-height: 1.55; text-align: justify; text-wrap: pretty; }
@@ -115,7 +115,7 @@ h1 {
 
 .contact { display: flex; align-items: center; gap: 12px; width: max-content; margin-bottom: 14px; font-size: 19px; }
 .home p + .contact { margin-top: 26px; }
-.icons { display: flex; gap: 22px; margin-top: 20px; }
+.icons { display: flex; gap: 22px; margin-top: 30px; }
 .icons a:hover { color: var(--muted); }
 
 @media (max-width: 860px) {
