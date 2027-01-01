@@ -16,6 +16,40 @@
   font-display: swap;
 }
 
+/* Georgia resized to match Source Serif, so text doesn't jump while the font loads */
+@font-face {
+  font-family: "Source Serif Fallback";
+  src: local("Georgia");
+  font-weight: 400;
+  font-style: normal;
+  size-adjust: 101.0%;
+  ascent-override: 102.6%;
+  descent-override: 33.2%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: "Source Serif Fallback";
+  src: local("Georgia Bold"), local("Georgia-Bold");
+  font-weight: 600 700;
+  font-style: normal;
+  size-adjust: 88.9%;
+  ascent-override: 116.5%;
+  descent-override: 37.7%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: "Source Serif Fallback";
+  src: local("Georgia Italic"), local("Georgia-Italic");
+  font-weight: 400;
+  font-style: italic;
+  size-adjust: 95.7%;
+  ascent-override: 108.3%;
+  descent-override: 35.0%;
+  line-gap-override: 0%;
+}
+
 :root {
   --text: #111;
   --muted: #666;
@@ -36,7 +70,7 @@ body {
   padding: 48px 24px 80px;
   background: #fff;
   color: var(--text);
-  font-family: "Source Serif 4", Georgia, "Times New Roman", serif;
+  font-family: "Source Serif 4", "Source Serif Fallback", Georgia, "Times New Roman", serif;
   font-size: 18px;
   line-height: 1.5;
 }
